@@ -1,0 +1,6 @@
+Lab 4 Reflection
+
+For Lab 4, I started building a Book Application. I created a Java class called Book to store information like the title,
+price, and purchase date. I also designed the user interface in the XML file,
+using ConstraintLayout and Guideline to neatly align the input boxes and the Submit and Clear buttons.
+This lab helped me understand how to set up a data model for my app.

@@ -1,0 +1,6 @@
+Lab 5 Reflection
+
+For Lab 5, I expanded my app by adding a working login page.
+I wrote code in UserLogin.java to check the username and password.
+If they are correct, I used an Intent to move the user to the main screen.
+I also improved the main page by adding a pop-up calendar for selecting dates and making the buttons change color when I choose the book type.
